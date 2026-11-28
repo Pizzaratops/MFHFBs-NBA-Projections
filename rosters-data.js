@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-11-27T18:40:59.647Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-11-28T17:21:58.385Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-11-27T18:40:59.647Z",
+ "fetchedAt": "2026-11-28T17:21:58.385Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -2415,6 +2415,15 @@ const ROSTERS_DATA = {
      "weight": "222 lbs",
      "age": 19,
      "espnId": "5231919"
+    },
+    {
+     "name": "Lawson Lovering",
+     "jersey": "34",
+     "position": "C",
+     "height": "7' 1\"",
+     "weight": "233 lbs",
+     "age": 23,
+     "espnId": "4596528"
     },
     {
      "name": "Jahmai Mashack",
