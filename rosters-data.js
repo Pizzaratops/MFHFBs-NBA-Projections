@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-11-29T17:25:50.308Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-11-30T21:57:44.268Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-11-29T17:25:50.308Z",
+ "fetchedAt": "2026-11-30T21:57:44.268Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -664,7 +664,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 7\"",
      "weight": "236 lbs",
-     "age": 27,
+     "age": 28,
      "espnId": "4066218"
     }
    ]
@@ -2644,7 +2644,7 @@ const ROSTERS_DATA = {
      "position": "C",
      "height": "6' 11\"",
      "weight": "245 lbs",
-     "age": 28,
+     "age": 29,
      "espnId": "4278076"
     },
     {
@@ -3237,6 +3237,15 @@ const ROSTERS_DATA = {
      "weight": "210 lbs",
      "age": 21,
      "espnId": "5211983"
+    },
+    {
+     "name": "Mohamed Diawara",
+     "jersey": "51",
+     "position": "F",
+     "height": "6' 9\"",
+     "weight": "225 lbs",
+     "age": 21,
+     "espnId": "5289900"
     },
     {
      "name": "Andre Drummond",
