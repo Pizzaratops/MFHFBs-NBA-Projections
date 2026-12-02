@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-11-30T21:57:44.268Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-02T06:31:45.438Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-11-30T21:57:44.268Z",
+ "fetchedAt": "2026-12-02T06:31:45.438Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -4661,15 +4661,6 @@ const ROSTERS_DATA = {
      "espnId": "4277919"
     },
     {
-     "name": "Tony Bradley",
-     "jersey": "13",
-     "position": "C",
-     "height": "6' 10\"",
-     "weight": "248 lbs",
-     "age": 28,
-     "espnId": "4065673"
-    },
-    {
      "name": "Kobe Bufkin",
      "jersey": "0",
      "position": "G",
@@ -4794,6 +4785,15 @@ const ROSTERS_DATA = {
      "weight": "235 lbs",
      "age": 23,
      "espnId": "5105839"
+    },
+    {
+     "name": "Cam Thomas",
+     "jersey": "24",
+     "position": "G",
+     "height": "6' 3\"",
+     "weight": "210 lbs",
+     "age": 25,
+     "espnId": "4432174"
     }
    ]
   },
