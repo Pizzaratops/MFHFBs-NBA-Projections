@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-02T06:31:45.438Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-03T10:58:23.795Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-02T06:31:45.438Z",
+ "fetchedAt": "2026-12-03T10:58:23.795Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -982,7 +982,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 6\"",
      "weight": "215 lbs",
-     "age": 23,
+     "age": 24,
      "espnId": "4683747"
     },
     {
@@ -1618,7 +1618,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 2\"",
      "weight": "195 lbs",
-     "age": 33,
+     "age": 34,
      "espnId": "3134903"
     },
     {
@@ -3035,12 +3035,21 @@ const ROSTERS_DATA = {
      "espnId": "5144091"
     },
     {
+     "name": "Jalen Green",
+     "jersey": null,
+     "position": "G",
+     "height": "6' 4\"",
+     "weight": "186 lbs",
+     "age": 24,
+     "espnId": "4437244"
+    },
+    {
      "name": "AJ Johnson",
      "jersey": "14",
      "position": "G",
      "height": "6' 5\"",
      "weight": "160 lbs",
-     "age": 21,
+     "age": 22,
      "espnId": "5170947"
     },
     {
@@ -3105,15 +3114,6 @@ const ROSTERS_DATA = {
      "weight": "206 lbs",
      "age": 26,
      "espnId": "4397688"
-    },
-    {
-     "name": "Dejounte Murray",
-     "jersey": "5",
-     "position": "G",
-     "height": "6' 4\"",
-     "weight": "180 lbs",
-     "age": 30,
-     "espnId": "3907497"
     },
     {
      "name": "Jaron Pierre Jr.",
@@ -3493,7 +3493,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 7\"",
      "weight": "210 lbs",
-     "age": 31,
+     "age": 32,
      "espnId": "3133626"
     }
    ]
@@ -3902,15 +3902,6 @@ const ROSTERS_DATA = {
      "espnId": "4278402"
     },
     {
-     "name": "Jalen Green",
-     "jersey": "4",
-     "position": "G",
-     "height": "6' 4\"",
-     "weight": "186 lbs",
-     "age": 24,
-     "espnId": "4437244"
-    },
-    {
      "name": "Oso Ighodaro",
      "jersey": "11",
      "position": "F",
@@ -3936,6 +3927,15 @@ const ROSTERS_DATA = {
      "weight": "250 lbs",
      "age": 20,
      "espnId": "5203685"
+    },
+    {
+     "name": "Dejounte Murray",
+     "jersey": null,
+     "position": "G",
+     "height": "6' 4\"",
+     "weight": "180 lbs",
+     "age": 30,
+     "espnId": "3907497"
     },
     {
      "name": "Koa Peat",
