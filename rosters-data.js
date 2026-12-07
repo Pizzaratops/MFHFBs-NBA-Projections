@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-06T17:39:14.192Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-07T22:29:03.274Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-06T17:39:14.192Z",
+ "fetchedAt": "2026-12-07T22:29:03.274Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -2917,7 +2917,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 6\"",
      "weight": "186 lbs",
-     "age": 20,
+     "age": 21,
      "espnId": "5061585"
     },
     {
@@ -4254,15 +4254,6 @@ const ROSTERS_DATA = {
      "weight": "216 lbs",
      "age": 28,
      "espnId": "4279318"
-    },
-    {
-     "name": "Mason Plumlee",
-     "jersey": "24",
-     "position": "C",
-     "height": "7' 0\"",
-     "weight": "254 lbs",
-     "age": 36,
-     "espnId": "2488653"
     },
     {
      "name": "Maxime Raynaud",
