@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T22:29:03.274Z",
+ "fetchedAt": "2026-12-08T21:08:50.542Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1844,7 +1844,7 @@
      "position": "G",
      "height": "6' 8\"",
      "weight": "200 lbs",
-     "age": 21,
+     "age": 22,
      "espnId": "5157066"
     },
     {
@@ -4924,6 +4924,15 @@
      "weight": "205 lbs",
      "age": 21,
      "espnId": "5160992"
+    },
+    {
+     "name": "John Ukomadu",
+     "jersey": "14",
+     "position": "F",
+     "height": "6' 7\"",
+     "weight": "195 lbs",
+     "age": 25,
+     "espnId": "5106708"
     },
     {
      "name": "Tristan Vukcevic",

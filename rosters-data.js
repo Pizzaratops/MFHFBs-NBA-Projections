@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-07T22:29:03.274Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-08T21:08:50.542Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-07T22:29:03.274Z",
+ "fetchedAt": "2026-12-08T21:08:50.542Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1846,7 +1846,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 8\"",
      "weight": "200 lbs",
-     "age": 21,
+     "age": 22,
      "espnId": "5157066"
     },
     {
@@ -4926,6 +4926,15 @@ const ROSTERS_DATA = {
      "weight": "205 lbs",
      "age": 21,
      "espnId": "5160992"
+    },
+    {
+     "name": "John Ukomadu",
+     "jersey": "14",
+     "position": "F",
+     "height": "6' 7\"",
+     "weight": "195 lbs",
+     "age": 25,
+     "espnId": "5106708"
     },
     {
      "name": "Tristan Vukcevic",
