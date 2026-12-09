@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-08T21:08:50.542Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-09T23:53:06.631Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-08T21:08:50.542Z",
+ "fetchedAt": "2026-12-09T23:53:06.631Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -247,7 +247,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 8\"",
      "weight": "221 lbs",
-     "age": 28,
+     "age": 29,
      "espnId": "4065804"
     },
     {
@@ -903,15 +903,6 @@ const ROSTERS_DATA = {
      "weight": "205 lbs",
      "age": 30,
      "espnId": "4066757"
-    },
-    {
-     "name": "Riley Minix",
-     "jersey": "12",
-     "position": "F",
-     "height": "6' 7\"",
-     "weight": "230 lbs",
-     "age": 26,
-     "espnId": "5177362"
     },
     {
      "name": "Donovan Mitchell",
@@ -1918,7 +1909,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 8\"",
      "weight": "203 lbs",
-     "age": 30,
+     "age": 31,
      "espnId": "3133603"
     },
     {
@@ -2563,7 +2554,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 7\"",
      "weight": "220 lbs",
-     "age": 30,
+     "age": 31,
      "espnId": "3899664"
     },
     {
@@ -4800,15 +4791,6 @@ const ROSTERS_DATA = {
      "weight": "252 lbs",
      "age": 28,
      "espnId": "4278129"
-    },
-    {
-     "name": "Reece Beekman",
-     "jersey": "26",
-     "position": "G",
-     "height": "6' 3\"",
-     "weight": "190 lbs",
-     "age": 25,
-     "espnId": "4432187"
     },
     {
      "name": "Bub Carrington",
