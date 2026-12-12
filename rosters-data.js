@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-11T02:19:38.913Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-12T02:08:48.057Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-11T02:19:38.913Z",
+ "fetchedAt": "2026-12-12T02:08:48.057Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -401,15 +401,6 @@ const ROSTERS_DATA = {
      "espnId": "5174655"
     },
     {
-     "name": "Terance Mann",
-     "jersey": "14",
-     "position": "G",
-     "height": "6' 6\"",
-     "weight": "215 lbs",
-     "age": 30,
-     "espnId": "3907823"
-    },
-    {
      "name": "Josh Minott",
      "jersey": "00",
      "position": "F",
@@ -417,6 +408,15 @@ const ROSTERS_DATA = {
      "weight": "205 lbs",
      "age": 24,
      "espnId": "4687718"
+    },
+    {
+     "name": "Trey Murphy III",
+     "jersey": "25",
+     "position": "F",
+     "height": "6' 8\"",
+     "weight": "206 lbs",
+     "age": 26,
+     "espnId": "4397688"
     },
     {
      "name": "Grant Nelson",
@@ -428,13 +428,13 @@ const ROSTERS_DATA = {
      "espnId": "4702670"
     },
     {
-     "name": "Michael Porter Jr.",
-     "jersey": "17",
-     "position": "F",
-     "height": "6' 10\"",
-     "weight": "218 lbs",
-     "age": 28,
-     "espnId": "4278104"
+     "name": "Jordan Poole",
+     "jersey": "3",
+     "position": "G",
+     "height": "6' 4\"",
+     "weight": "194 lbs",
+     "age": 27,
+     "espnId": "4277956"
     },
     {
      "name": "Drake Powell",
@@ -2545,7 +2545,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 2\"",
      "weight": "210 lbs",
-     "age": 22,
+     "age": 23,
      "espnId": "4837356"
     },
     {
@@ -3062,6 +3062,15 @@ const ROSTERS_DATA = {
      "espnId": "3442"
     },
     {
+     "name": "Terance Mann",
+     "jersey": null,
+     "position": "G",
+     "height": "6' 6\"",
+     "weight": "215 lbs",
+     "age": 30,
+     "espnId": "3907823"
+    },
+    {
      "name": "Bennedict Mathurin",
      "jersey": "24",
      "position": "G",
@@ -3098,15 +3107,6 @@ const ROSTERS_DATA = {
      "espnId": "5061589"
     },
     {
-     "name": "Trey Murphy III",
-     "jersey": "25",
-     "position": "F",
-     "height": "6' 8\"",
-     "weight": "206 lbs",
-     "age": 26,
-     "espnId": "4397688"
-    },
-    {
      "name": "Jaron Pierre Jr.",
      "jersey": "10",
      "position": "G",
@@ -3116,13 +3116,13 @@ const ROSTERS_DATA = {
      "espnId": "4703115"
     },
     {
-     "name": "Jordan Poole",
-     "jersey": "3",
-     "position": "G",
-     "height": "6' 4\"",
-     "weight": "194 lbs",
-     "age": 27,
-     "espnId": "4277956"
+     "name": "Michael Porter Jr.",
+     "jersey": null,
+     "position": "F",
+     "height": "6' 10\"",
+     "weight": "218 lbs",
+     "age": 28,
+     "espnId": "4278104"
     },
     {
      "name": "Derik Queen",
@@ -3921,7 +3921,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Dejounte Murray",
-     "jersey": null,
+     "jersey": "5",
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",
