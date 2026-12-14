@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-13T00:52:16.128Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-14T00:31:25.159Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-13T00:52:16.128Z",
+ "fetchedAt": "2026-12-14T00:31:25.159Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -411,7 +411,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Trey Murphy III",
-     "jersey": "25",
+     "jersey": "7",
      "position": "F",
      "height": "6' 8\"",
      "weight": "206 lbs",
@@ -429,7 +429,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Jordan Poole",
-     "jersey": "3",
+     "jersey": "12",
      "position": "G",
      "height": "6' 4\"",
      "weight": "194 lbs",
@@ -771,6 +771,15 @@ const ROSTERS_DATA = {
      "weight": "225 lbs",
      "age": 25,
      "espnId": "4432822"
+    },
+    {
+     "name": "Drew Peterson",
+     "jersey": "13",
+     "position": "F",
+     "height": "6' 8\"",
+     "weight": "205 lbs",
+     "age": 27,
+     "espnId": "4397689"
     },
     {
      "name": "Norman Powell",
