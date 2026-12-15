@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-14T00:31:25.159Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-15T06:08:00.420Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-14T00:31:25.159Z",
+ "fetchedAt": "2026-12-15T06:08:00.420Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -3036,7 +3036,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Jalen Green",
-     "jersey": null,
+     "jersey": "4",
      "position": "G",
      "height": "6' 4\"",
      "weight": "186 lbs",
@@ -3072,7 +3072,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Terance Mann",
-     "jersey": null,
+     "jersey": "3",
      "position": "G",
      "height": "6' 6\"",
      "weight": "215 lbs",
@@ -3126,7 +3126,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Michael Porter Jr.",
-     "jersey": null,
+     "jersey": "5",
      "position": "F",
      "height": "6' 10\"",
      "weight": "218 lbs",
@@ -3930,7 +3930,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Dejounte Murray",
-     "jersey": "5",
+     "jersey": null,
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",
