@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-15T06:08:00.420Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-16T04:05:58.961Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-15T06:08:00.420Z",
+ "fetchedAt": "2026-12-16T04:05:58.961Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -3930,7 +3930,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Dejounte Murray",
-     "jersey": null,
+     "jersey": "5",
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",

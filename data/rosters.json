@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T06:08:00.420Z",
+ "fetchedAt": "2026-12-16T04:05:58.961Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -3928,7 +3928,7 @@
     },
     {
      "name": "Dejounte Murray",
-     "jersey": null,
+     "jersey": "5",
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",
