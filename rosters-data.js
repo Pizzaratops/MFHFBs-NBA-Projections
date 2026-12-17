@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-16T19:16:40.547Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-17T15:37:32.447Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-16T19:16:40.547Z",
+ "fetchedAt": "2026-12-17T15:37:32.447Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1223,13 +1223,22 @@ const ROSTERS_DATA = {
      "espnId": "4065813"
     },
     {
-     "name": "Aaron Gordon",
-     "jersey": "32",
+     "name": "Kris Dunn",
+     "jersey": null,
+     "position": "G",
+     "height": "6' 3\"",
+     "weight": "205 lbs",
+     "age": 32,
+     "espnId": "2991139"
+    },
+    {
+     "name": "Rui Hachimura",
+     "jersey": null,
      "position": "F",
      "height": "6' 8\"",
-     "weight": "235 lbs",
-     "age": 31,
-     "espnId": "3064290"
+     "weight": "230 lbs",
+     "age": 28,
+     "espnId": "4066648"
     },
     {
      "name": "DaRon Holmes II",
@@ -1286,6 +1295,15 @@ const ROSTERS_DATA = {
      "espnId": "3135046"
     },
     {
+     "name": "Derrick Jones Jr.",
+     "jersey": null,
+     "position": "F",
+     "height": "6' 6\"",
+     "weight": "210 lbs",
+     "age": 29,
+     "espnId": "3936099"
+    },
+    {
      "name": "Jamal Murray",
      "jersey": "27",
      "position": "G",
@@ -1302,15 +1320,6 @@ const ROSTERS_DATA = {
      "weight": "180 lbs",
      "age": 23,
      "espnId": "4433629"
-    },
-    {
-     "name": "Zeke Nnaji",
-     "jersey": "22",
-     "position": "F",
-     "height": "6' 10\"",
-     "weight": "240 lbs",
-     "age": 25,
-     "espnId": "4431690"
     },
     {
      "name": "Julian Strawther",
@@ -2018,15 +2027,6 @@ const ROSTERS_DATA = {
      "espnId": "5106258"
     },
     {
-     "name": "Kris Dunn",
-     "jersey": "8",
-     "position": "G",
-     "height": "6' 3\"",
-     "weight": "205 lbs",
-     "age": 32,
-     "espnId": "2991139"
-    },
-    {
      "name": "Darius Garland",
      "jersey": "10",
      "position": "G",
@@ -2036,13 +2036,13 @@ const ROSTERS_DATA = {
      "espnId": "4396907"
     },
     {
-     "name": "Rui Hachimura",
-     "jersey": "28",
+     "name": "Aaron Gordon",
+     "jersey": "32",
      "position": "F",
      "height": "6' 8\"",
-     "weight": "230 lbs",
-     "age": 28,
-     "espnId": "4066648"
+     "weight": "235 lbs",
+     "age": 31,
+     "espnId": "3064290"
     },
     {
      "name": "Brandon Ingram",
@@ -2061,15 +2061,6 @@ const ROSTERS_DATA = {
      "weight": "205 lbs",
      "age": 24,
      "espnId": "4432170"
-    },
-    {
-     "name": "Derrick Jones Jr.",
-     "jersey": "5",
-     "position": "F",
-     "height": "6' 6\"",
-     "weight": "210 lbs",
-     "age": 29,
-     "espnId": "3936099"
     },
     {
      "name": "Brook Lopez",
@@ -2115,6 +2106,15 @@ const ROSTERS_DATA = {
      "weight": "242 lbs",
      "age": 23,
      "espnId": "5108024"
+    },
+    {
+     "name": "Zeke Nnaji",
+     "jersey": "22",
+     "position": "F",
+     "height": "6' 10\"",
+     "weight": "240 lbs",
+     "age": 25,
+     "espnId": "4431690"
     },
     {
      "name": "Jalen Pickett",
@@ -3979,7 +3979,7 @@ const ROSTERS_DATA = {
      "position": "C",
      "height": "7' 1\"",
      "weight": "240 lbs",
-     "age": 24,
+     "age": 25,
      "espnId": "4701232"
     }
    ]
@@ -4180,7 +4180,7 @@ const ROSTERS_DATA = {
      "position": "C",
      "height": "6' 10\"",
      "weight": "255 lbs",
-     "age": 24,
+     "age": 25,
      "espnId": "4433174"
     },
     {
