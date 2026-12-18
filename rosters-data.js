@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-17T15:37:32.447Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-18T15:35:50.431Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-17T15:37:32.447Z",
+ "fetchedAt": "2026-12-18T15:35:50.431Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -715,7 +715,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 11\"",
      "weight": "206 lbs",
-     "age": 19,
+     "age": 20,
      "espnId": "5242496"
     },
     {
@@ -742,7 +742,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 4\"",
      "weight": "220 lbs",
-     "age": 33,
+     "age": 34,
      "espnId": "2990984"
     },
     {
@@ -2395,7 +2395,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 9\"",
      "weight": "210 lbs",
-     "age": 21,
+     "age": 22,
      "espnId": "5105550"
     },
     {
