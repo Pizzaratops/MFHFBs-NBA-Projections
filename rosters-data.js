@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-19T14:52:00.207Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-20T15:02:41.233Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-19T14:52:00.207Z",
+ "fetchedAt": "2026-12-20T15:02:41.233Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -21,7 +21,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Rafael Castro",
-     "jersey": null,
+     "jersey": "30",
      "position": "F",
      "height": "6' 9\"",
      "weight": "224 lbs",
@@ -791,15 +791,6 @@ const ROSTERS_DATA = {
      "espnId": "2595516"
     },
     {
-     "name": "Orlando Robinson",
-     "jersey": "00",
-     "position": "C",
-     "height": "6' 10\"",
-     "weight": "235 lbs",
-     "age": 26,
-     "espnId": "4593049"
-    },
-    {
      "name": "Jaylin Sellers",
      "jersey": "22",
      "position": "G",
@@ -973,7 +964,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 8\"",
      "weight": "210 lbs",
-     "age": 25,
+     "age": 26,
      "espnId": "5106268"
     },
     {
@@ -1224,7 +1215,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Kris Dunn",
-     "jersey": null,
+     "jersey": "22",
      "position": "G",
      "height": "6' 3\"",
      "weight": "205 lbs",
@@ -1233,7 +1224,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Rui Hachimura",
-     "jersey": null,
+     "jersey": "8",
      "position": "F",
      "height": "6' 8\"",
      "weight": "230 lbs",
@@ -1296,7 +1287,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Derrick Jones Jr.",
-     "jersey": null,
+     "jersey": "24",
      "position": "F",
      "height": "6' 6\"",
      "weight": "210 lbs",
@@ -1441,7 +1432,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 3\"",
      "weight": "206 lbs",
-     "age": 24,
+     "age": 25,
      "espnId": "4700852"
     },
     {
@@ -2178,7 +2169,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Carson Cooper",
-     "jersey": null,
+     "jersey": "20",
      "position": "C",
      "height": "6' 11\"",
      "weight": "245 lbs",

@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19T14:52:00.207Z",
+ "fetchedAt": "2026-12-20T15:02:41.233Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -19,7 +19,7 @@
     },
     {
      "name": "Rafael Castro",
-     "jersey": null,
+     "jersey": "30",
      "position": "F",
      "height": "6' 9\"",
      "weight": "224 lbs",
@@ -789,15 +789,6 @@
      "espnId": "2595516"
     },
     {
-     "name": "Orlando Robinson",
-     "jersey": "00",
-     "position": "C",
-     "height": "6' 10\"",
-     "weight": "235 lbs",
-     "age": 26,
-     "espnId": "4593049"
-    },
-    {
      "name": "Jaylin Sellers",
      "jersey": "22",
      "position": "G",
@@ -971,7 +962,7 @@
      "position": "F",
      "height": "6' 8\"",
      "weight": "210 lbs",
-     "age": 25,
+     "age": 26,
      "espnId": "5106268"
     },
     {
@@ -1222,7 +1213,7 @@
     },
     {
      "name": "Kris Dunn",
-     "jersey": null,
+     "jersey": "22",
      "position": "G",
      "height": "6' 3\"",
      "weight": "205 lbs",
@@ -1231,7 +1222,7 @@
     },
     {
      "name": "Rui Hachimura",
-     "jersey": null,
+     "jersey": "8",
      "position": "F",
      "height": "6' 8\"",
      "weight": "230 lbs",
@@ -1294,7 +1285,7 @@
     },
     {
      "name": "Derrick Jones Jr.",
-     "jersey": null,
+     "jersey": "24",
      "position": "F",
      "height": "6' 6\"",
      "weight": "210 lbs",
@@ -1439,7 +1430,7 @@
      "position": "G",
      "height": "6' 3\"",
      "weight": "206 lbs",
-     "age": 24,
+     "age": 25,
      "espnId": "4700852"
     },
     {
@@ -2176,7 +2167,7 @@
     },
     {
      "name": "Carson Cooper",
-     "jersey": null,
+     "jersey": "20",
      "position": "C",
      "height": "6' 11\"",
      "weight": "245 lbs",
