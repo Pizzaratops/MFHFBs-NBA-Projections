@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-20T15:02:41.233Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-21T18:37:18.342Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-20T15:02:41.233Z",
+ "fetchedAt": "2026-12-21T18:37:18.342Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1060,7 +1060,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 9\"",
      "weight": "205 lbs",
-     "age": 19,
+     "age": 20,
      "espnId": "5041939"
     },
     {
@@ -1976,6 +1976,15 @@ const ROSTERS_DATA = {
      "espnId": "5106060"
     },
     {
+     "name": "Blake Wesley",
+     "jersey": "8",
+     "position": "G",
+     "height": "6' 4\"",
+     "weight": "190 lbs",
+     "age": 23,
+     "espnId": "4683935"
+    },
+    {
      "name": "Ivica Zubac",
      "jersey": "40",
      "position": "C",
@@ -2028,7 +2037,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Aaron Gordon",
-     "jersey": null,
+     "jersey": "32",
      "position": "F",
      "height": "6' 8\"",
      "weight": "235 lbs",
@@ -2100,7 +2109,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Zeke Nnaji",
-     "jersey": null,
+     "jersey": "22",
      "position": "F",
      "height": "6' 10\"",
      "weight": "240 lbs",
@@ -2142,15 +2151,6 @@ const ROSTERS_DATA = {
      "weight": "188 lbs",
      "age": 19,
      "espnId": "5254165"
-    },
-    {
-     "name": "Blake Wesley",
-     "jersey": "20",
-     "position": "G",
-     "height": "6' 4\"",
-     "weight": "190 lbs",
-     "age": 23,
-     "espnId": "4683935"
     }
    ]
   },
@@ -3921,7 +3921,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Dejounte Murray",
-     "jersey": null,
+     "jersey": "5",
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",
@@ -4348,7 +4348,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 3\"",
      "weight": "190 lbs",
-     "age": 28,
+     "age": 29,
      "espnId": "4066259"
     },
     {
@@ -4527,6 +4527,15 @@ const ROSTERS_DATA = {
      "weight": "245 lbs",
      "age": 26,
      "espnId": "4431684"
+    },
+    {
+     "name": "Tyreke Key",
+     "jersey": "11",
+     "position": "G",
+     "height": "6' 2\"",
+     "weight": "207 lbs",
+     "age": 28,
+     "espnId": "4279143"
     },
     {
      "name": "Kawhi Leonard",
