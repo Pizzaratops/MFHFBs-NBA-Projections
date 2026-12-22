@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-21T18:37:18.342Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-22T16:28:47.692Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-21T18:37:18.342Z",
+ "fetchedAt": "2026-12-22T16:28:47.692Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -4284,7 +4284,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Gabe Vincent",
-     "jersey": null,
+     "jersey": "10",
      "position": "G",
      "height": "6' 2\"",
      "weight": "200 lbs",
