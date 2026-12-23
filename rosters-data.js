@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-22T16:28:47.692Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-23T16:17:43.128Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-22T16:28:47.692Z",
+ "fetchedAt": "2026-12-23T16:17:43.128Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
