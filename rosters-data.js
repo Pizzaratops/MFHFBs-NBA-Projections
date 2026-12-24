@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-23T16:17:43.128Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-24T16:08:09.299Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-23T16:17:43.128Z",
+ "fetchedAt": "2026-12-24T16:08:09.299Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1645,7 +1645,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 3\"",
      "weight": "206 lbs",
-     "age": 23,
+     "age": 24,
      "espnId": "4897262"
     },
     {
@@ -2037,7 +2037,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Aaron Gordon",
-     "jersey": "32",
+     "jersey": null,
      "position": "F",
      "height": "6' 8\"",
      "weight": "235 lbs",
@@ -3921,7 +3921,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Dejounte Murray",
-     "jersey": "5",
+     "jersey": null,
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",
