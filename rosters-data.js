@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-24T16:08:09.299Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-25T16:13:34.506Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-24T16:08:09.299Z",
+ "fetchedAt": "2026-12-25T16:13:34.506Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -2037,7 +2037,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Aaron Gordon",
-     "jersey": null,
+     "jersey": "32",
      "position": "F",
      "height": "6' 8\"",
      "weight": "235 lbs",
@@ -3417,7 +3417,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Micah Peavy",
-     "jersey": null,
+     "jersey": "16",
      "position": "G",
      "height": "6' 7\"",
      "weight": "220 lbs",
@@ -3921,7 +3921,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Dejounte Murray",
-     "jersey": null,
+     "jersey": "4",
      "position": "G",
      "height": "6' 4\"",
      "weight": "180 lbs",
