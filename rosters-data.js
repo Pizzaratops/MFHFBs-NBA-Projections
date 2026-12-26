@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-25T16:13:34.506Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-26T15:30:57.672Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-25T16:13:34.506Z",
+ "fetchedAt": "2026-12-26T15:30:57.672Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -2807,15 +2807,6 @@ const ROSTERS_DATA = {
      "espnId": "4277922"
     },
     {
-     "name": "Gary Trent Jr.",
-     "jersey": "5",
-     "position": "G",
-     "height": "6' 5\"",
-     "weight": "204 lbs",
-     "age": 27,
-     "espnId": "4277843"
-    },
-    {
      "name": "Myles Turner",
      "jersey": "3",
      "position": "C",
@@ -2859,7 +2850,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Johni Broome",
-     "jersey": "22",
+     "jersey": "12",
      "position": "F",
      "height": "6' 10\"",
      "weight": "235 lbs",
@@ -3430,7 +3421,7 @@ const ROSTERS_DATA = {
      "position": "C",
      "height": "6' 9\"",
      "weight": "250 lbs",
-     "age": 20,
+     "age": 21,
      "espnId": "5061603"
     },
     {
