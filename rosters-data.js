@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-26T15:30:57.672Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-27T15:51:19.537Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-26T15:30:57.672Z",
+ "fetchedAt": "2026-12-27T15:51:19.537Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -211,7 +211,7 @@ const ROSTERS_DATA = {
      "position": "C",
      "height": "6' 10\"",
      "weight": "243 lbs",
-     "age": 27,
+     "age": 28,
      "espnId": "4277951"
     },
     {
@@ -4098,12 +4098,21 @@ const ROSTERS_DATA = {
     },
     {
      "name": "John Tonje",
-     "jersey": "2",
+     "jersey": "4",
      "position": "F",
      "height": "6' 5\"",
      "weight": "225 lbs",
      "age": 25,
      "espnId": "4593043"
+    },
+    {
+     "name": "Gary Trent Jr.",
+     "jersey": "2",
+     "position": "G",
+     "height": "6' 5\"",
+     "weight": "204 lbs",
+     "age": 27,
+     "espnId": "4277843"
     },
     {
      "name": "Robert Williams III",
@@ -4543,7 +4552,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 2\"",
      "weight": "212 lbs",
-     "age": 24,
+     "age": 25,
      "espnId": "4702656"
     },
     {
