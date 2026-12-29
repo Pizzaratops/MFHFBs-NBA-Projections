@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-28T19:45:12.194Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-29T16:56:59.715Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-28T19:45:12.194Z",
+ "fetchedAt": "2026-12-29T16:56:59.715Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1194,15 +1194,6 @@ const ROSTERS_DATA = {
      "weight": "220 lbs",
      "age": 23,
      "espnId": "4698719"
-    },
-    {
-     "name": "DeMar DeRozan",
-     "jersey": "10",
-     "position": "G",
-     "height": "6' 6\"",
-     "weight": "220 lbs",
-     "age": 37,
-     "espnId": "3978"
     },
     {
      "name": "Alpha Diallo",
