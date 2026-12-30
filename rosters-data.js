@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-29T16:56:59.715Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-30T16:48:40.263Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-29T16:56:59.715Z",
+ "fetchedAt": "2026-12-30T16:48:40.263Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -773,15 +773,6 @@ const ROSTERS_DATA = {
      "espnId": "4432822"
     },
     {
-     "name": "Drew Peterson",
-     "jersey": "13",
-     "position": "F",
-     "height": "6' 8\"",
-     "weight": "205 lbs",
-     "age": 27,
-     "espnId": "4397689"
-    },
-    {
      "name": "Norman Powell",
      "jersey": "24",
      "position": "G",
@@ -1532,13 +1523,13 @@ const ROSTERS_DATA = {
      "espnId": "3975"
     },
     {
-     "name": "Draymond Green",
-     "jersey": "23",
+     "name": "Anthony Davis",
+     "jersey": null,
      "position": "F",
-     "height": "6' 6\"",
-     "weight": "230 lbs",
-     "age": 36,
-     "espnId": "6589"
+     "height": "6' 10\"",
+     "weight": "253 lbs",
+     "age": 33,
+     "espnId": "6583"
     },
     {
      "name": "Al Horford",
@@ -1586,15 +1577,6 @@ const ROSTERS_DATA = {
      "espnId": "4066436"
     },
     {
-     "name": "Moses Moody",
-     "jersey": "4",
-     "position": "G",
-     "height": "6' 5\"",
-     "weight": "211 lbs",
-     "age": 24,
-     "espnId": "4432171"
-    },
-    {
      "name": "Georges Niang",
      "jersey": "32",
      "position": "F",
@@ -1620,15 +1602,6 @@ const ROSTERS_DATA = {
      "weight": "205 lbs",
      "age": 23,
      "espnId": "4709138"
-    },
-    {
-     "name": "Kristaps Porzingis",
-     "jersey": "7",
-     "position": "C",
-     "height": "7' 2\"",
-     "weight": "240 lbs",
-     "age": 31,
-     "espnId": "3102531"
     },
     {
      "name": "Will Richard",
@@ -4643,15 +4616,6 @@ const ROSTERS_DATA = {
      "espnId": "4277919"
     },
     {
-     "name": "Kobe Bufkin",
-     "jersey": "0",
-     "position": "G",
-     "height": "6' 4\"",
-     "weight": "195 lbs",
-     "age": 23,
-     "espnId": "4683736"
-    },
-    {
      "name": "Isaiah Collier",
      "jersey": "8",
      "position": "G",
@@ -4695,6 +4659,15 @@ const ROSTERS_DATA = {
      "weight": "220 lbs",
      "age": 26,
      "espnId": "4397077"
+    },
+    {
+     "name": "Chucky Hepburn",
+     "jersey": null,
+     "position": "G",
+     "height": "6' 0\"",
+     "weight": "193 lbs",
+     "age": 23,
+     "espnId": "4590360"
     },
     {
      "name": "Harrison Ingram",
@@ -4820,15 +4793,6 @@ const ROSTERS_DATA = {
      "espnId": "5104155"
     },
     {
-     "name": "Anthony Davis",
-     "jersey": "23",
-     "position": "F",
-     "height": "6' 10\"",
-     "weight": "253 lbs",
-     "age": 33,
-     "espnId": "6583"
-    },
-    {
      "name": "AJ Dybantsa",
      "jersey": "4",
      "position": "F",
@@ -4854,6 +4818,15 @@ const ROSTERS_DATA = {
      "weight": "230 lbs",
      "age": 34,
      "espnId": "2581184"
+    },
+    {
+     "name": "Draymond Green",
+     "jersey": "23",
+     "position": "PF",
+     "height": "6' 6\"",
+     "weight": "230 lbs",
+     "age": 36,
+     "espnId": "6589"
     },
     {
      "name": "Tre Johnson",
@@ -4883,6 +4856,15 @@ const ROSTERS_DATA = {
      "espnId": "6609"
     },
     {
+     "name": "Moses Moody",
+     "jersey": "4",
+     "position": "G",
+     "height": "6' 5\"",
+     "weight": "211 lbs",
+     "age": 24,
+     "espnId": "4432171"
+    },
+    {
      "name": "Felix Okpara",
      "jersey": "34",
      "position": "F",
@@ -4890,6 +4872,15 @@ const ROSTERS_DATA = {
      "weight": "237 lbs",
      "age": 22,
      "espnId": "5105841"
+    },
+    {
+     "name": "Kristaps Porzingis",
+     "jersey": null,
+     "position": "C",
+     "height": "7' 2\"",
+     "weight": "240 lbs",
+     "age": 31,
+     "espnId": "3102531"
     },
     {
      "name": "Will Riley",
