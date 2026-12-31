@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T16:48:40.263Z",
+ "fetchedAt": "2026-12-31T16:58:26.333Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1522,7 +1522,7 @@
     },
     {
      "name": "Anthony Davis",
-     "jersey": null,
+     "jersey": "3",
      "position": "F",
      "height": "6' 10\"",
      "weight": "253 lbs",
@@ -2606,7 +2606,7 @@
      "position": "G",
      "height": "6' 2\"",
      "weight": "200 lbs",
-     "age": 28,
+     "age": 29,
      "espnId": "4066993"
     },
     {
@@ -3701,7 +3701,7 @@
      "position": "F",
      "height": "6' 9\"",
      "weight": "250 lbs",
-     "age": 41,
+     "age": 42,
      "espnId": "1966"
     },
     {

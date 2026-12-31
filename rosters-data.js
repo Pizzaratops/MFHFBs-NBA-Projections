@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-30T16:48:40.263Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-31T16:58:26.333Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-30T16:48:40.263Z",
+ "fetchedAt": "2026-12-31T16:58:26.333Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1524,7 +1524,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Anthony Davis",
-     "jersey": null,
+     "jersey": "3",
      "position": "F",
      "height": "6' 10\"",
      "weight": "253 lbs",
@@ -2608,7 +2608,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 2\"",
      "weight": "200 lbs",
-     "age": 28,
+     "age": 29,
      "espnId": "4066993"
     },
     {
@@ -3703,7 +3703,7 @@ const ROSTERS_DATA = {
      "position": "F",
      "height": "6' 9\"",
      "weight": "250 lbs",
-     "age": 41,
+     "age": 42,
      "espnId": "1966"
     },
     {
