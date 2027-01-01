@@ -1,7 +1,7 @@
-// Automatisch generiert von scripts/fetch-rosters.mjs — 2026-12-31T16:58:26.333Z
+// Automatisch generiert von scripts/fetch-rosters.mjs — 2027-01-01T17:05:59.315Z
 // Quelle: ESPN (site.api.espn.com)
 const ROSTERS_DATA = {
- "fetchedAt": "2026-12-31T16:58:26.333Z",
+ "fetchedAt": "2027-01-01T17:05:59.315Z",
  "source": "ESPN (site.api.espn.com)",
  "teamCount": 30,
  "errors": [],
@@ -1801,7 +1801,7 @@ const ROSTERS_DATA = {
      "position": "G",
      "height": "6' 7\"",
      "weight": "250 lbs",
-     "age": 26,
+     "age": 27,
      "espnId": "4431752"
     },
     {
@@ -2073,7 +2073,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Zeke Nnaji",
-     "jersey": "22",
+     "jersey": "20",
      "position": "F",
      "height": "6' 10\"",
      "weight": "240 lbs",
@@ -4821,7 +4821,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Draymond Green",
-     "jersey": "23",
+     "jersey": null,
      "position": "PF",
      "height": "6' 6\"",
      "weight": "230 lbs",
@@ -4857,7 +4857,7 @@ const ROSTERS_DATA = {
     },
     {
      "name": "Moses Moody",
-     "jersey": "4",
+     "jersey": null,
      "position": "G",
      "height": "6' 5\"",
      "weight": "211 lbs",
